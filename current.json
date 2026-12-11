@@ -1,9 +1,9 @@
 {
-  "usd_inr": 92.78,
-  "eur_inr": 100.71,
+  "usd_inr": 92.42,
+  "eur_inr": 100.0,
   "usd_inr_prev": 92.78,
   "eur_inr_prev": 100.71,
-  "rate_date": "2026-12-10",
-  "updated_at": "2026-12-11T07:30:07",
+  "rate_date": "2026-12-11",
+  "updated_at": "2026-12-11T19:18:37",
   "today": "2026-12-11"
 }
